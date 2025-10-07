@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Create Order - FashionLine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header><h1>Create Order</h1></header>
+
+    <section class="card">
+      <form id="orderForm">
+        <label>Order code:<br><input name="order_code" required></label>
+        <label>Full name:<br><input name="customer_name" required></label>
+        <label>Address:<br><input name="address"></label>
+        <label>Email:<br><input name="email" type="email"></label>
+        <label>Phone:<br><input name="phone"></label>
+
+        <fieldset>
+          <legend>Products (check to include and add quantity)</legend>
+
+          <label><input type="checkbox" name="prod_tshirt_incl"> T-shirt — 15.99€ 
+            <input type="number" name="prod_tshirt_qty" min="1" value="1"></label>
+
+          <label><input type="checkbox" name="prod_jeans_incl"> Jeans — 29.99€ 
+            <input type="number" name="prod_jeans_qty" min="1" value="1"></label>
+
+          <label><input type="checkbox" name="prod_hoodie_incl"> Hoodie — 49.99€ 
+             <input type="number" name="prod_hoodie_qty" min="1" value="1"></label>
+
+          <label><input type="checkbox" name="prod_sneakers_incl"> Sneakers — 59.99€ 
+            <input type="number" name="prod_sneakers_qty" min="1" value="1"></label>
+        </fieldset>
+
+        <div class="buttons">
+          <button type="submit" class="btn">Send to server</button>
+          <a class="btn" href="menu.html">Back to Menu</a>
+        </div>
+
+        <p id="result" class="result"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

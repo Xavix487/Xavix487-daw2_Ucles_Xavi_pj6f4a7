@@ -1,0 +1,1 @@
+This folder will contain the binary orders file: onlineOrders.db (created when the first order is saved).

@@ -43,10 +43,7 @@ header h1 {
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-.card:hover {
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
-  transform: translateY(-2px);
-}
+
 
 label {
   display: block;
@@ -132,11 +129,45 @@ legend {
   transform: translateY(-1px);
 }
 
-.result {
-  background: #f0f4ff;
-  padding: 10px;
-  border-radius: 6px;
-  margin-top: 14px;
-  white-space: pre-wrap;
-  border-left: 4px solid var(--accent);
+
+
+.logo {
+  height: 60px;
+  max-width: 160px;
+  object-fit: contain;
+  border-radius: 8px;
 }
+
+/* --- Ajuste visual de productos en el formulario --- */
+fieldset {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  text-align: left; 
+}
+
+fieldset label {
+  align-items: center;
+  justify-content: flex-start; 
+  gap: 10px;
+  padding: 2px 5px;
+  background: #fdfeff;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+fieldset label input[type="checkbox"] {
+  margin-top: 100;
+  transform: scale(1.2);
+}
+
+fieldset label input[type="number"] {
+  width: 70px;
+  margin-left: 8px;
+  text-align: center;
+  padding: 6px;
+}
+
+
